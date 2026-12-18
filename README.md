@@ -418,7 +418,7 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
 
 ## 👨‍💻 Autoria
 
-- **Autor:** Hallison Assunção Costa
+- **Autor:** Hallison Assunção
 - **Projeto:** Veloce Logística Inteligente
 - **Área:** Desenvolvimento de Software Full Stack
 - **Segmento:** Gestão de Frotas e Manutenção Preditiva
