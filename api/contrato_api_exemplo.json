@@ -1,0 +1,21 @@
+{
+  "endpoint_predicao": "POST /api/v1/telemetrias/{id}/analisar/",
+  "request_payload": {
+    "veiculo_id": 42,
+    "placa": "BRA2E19",
+    "telemetria": {
+      "temperatura_motor": 104.5,
+      "consumo_medio": 2.1,
+      "codigo_erro_obd": "P0217",
+      "quilometragem": 185420.0
+    }
+  },
+  "response_payload": {
+    "componente_risco": "motor",
+    "probabilidade_falha": 87.4,
+    "prioridade": "CRITICO",
+    "prazo_estimado_dias": 3,
+    "recomendacao": "Risco elevado de superaquecimento. Recomenda-se parada de segurança e inspeção do sistema de arrefecimento.",
+    "notificar_whatsapp": true
+  }
+}
