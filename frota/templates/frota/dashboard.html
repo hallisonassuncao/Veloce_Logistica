@@ -341,6 +341,21 @@
     lucide.createIcons();
     let chart;
 
+    function getCookie(name) {
+      let cookieValue = null;
+      if (document.cookie && document.cookie !== '') {
+        const cookies = document.cookie.split(';');
+        for (let i = 0; i < cookies.length; i++) {
+          const cookie = cookies[i].trim();
+          if (cookie.startsWith(name + '=')) {
+            cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+            break;
+          }
+        }
+      }
+      return cookieValue;
+    }
+
     function toast(msg, isError = false) {
       const el = document.getElementById('toast');
       el.innerHTML = `<i data-lucide="${isError ? 'x-circle' : 'check-circle-2'}" class="w-4 h-4"></i><span>${msg}</span>`;
@@ -449,7 +464,12 @@
     }
 
     async function analisarTelemetria(id) {
-      const res = await fetch(`/api/v1/telemetrias/${id}/analisar/`, { method: 'POST' });
+      const res = await fetch(`/api/v1/telemetrias/${id}/analisar/`, {
+        method: 'POST',
+        headers: {
+          'X-CSRFToken': getCookie('csrftoken')
+        }
+      });
       if (res.ok) {
         const data = await res.json();
         toast(`Análise concluída: ${data.predicao.prioridade} (${data.predicao.probabilidade_falha}%)`);
@@ -462,7 +482,10 @@
     async function concluirOS(id) {
       const res = await fetch(`/api/v1/ordens-servico/${id}/status/`, {
         method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': getCookie('csrftoken')
+        },
         body: JSON.stringify({ status: 'CONCLUIDA' })
       });
       if (res.ok) {
@@ -475,7 +498,10 @@
       e.preventDefault();
       const res = await fetch('/api/v1/motoristas/', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': getCookie('csrftoken')
+        },
         body: JSON.stringify({
           nome: document.getElementById('mot-nome').value,
           cnh: document.getElementById('mot-cnh').value,
@@ -494,10 +520,13 @@
       const motoristaVal = document.getElementById('vei-motorista').value;
       const res = await fetch('/api/v1/veiculos/', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': getCookie('csrftoken')
+        },
         body: JSON.stringify({
-          placa: document.getElementById('vei-placa').value.toUpperCase(),
-          modelo: document.getElementById('vei-modelo').value,
+          placa: document.getElementById('vei-placa').value.trim().toUpperCase(),
+          modelo: document.getElementById('vei-modelo').value.trim(),
           ano: parseInt(document.getElementById('vei-ano').value),
           quilometragem_atual: parseFloat(document.getElementById('vei-km').value),
           motorista: motoristaVal ? parseInt(motoristaVal) : null
@@ -507,7 +536,10 @@
         toast('Veículo cadastrado!');
         e.target.reset();
         fetchAll();
-      } else toast('Erro ao cadastrar veículo (placa já existe?).', true);
+      } else {
+        const err = await res.json().catch(() => ({}));
+        toast(JSON.stringify(err) || `Erro ${res.status} ao cadastrar veículo.`, true);
+      }
     });
 
     document.getElementById('form-telemetria').addEventListener('submit', async e => {
@@ -516,7 +548,10 @@
       if (!veiculoId) return toast('Cadastre um veículo primeiro.', true);
       const res = await fetch('/api/v1/telemetrias/', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRFToken': getCookie('csrftoken')
+        },
         body: JSON.stringify({
           veiculo: parseInt(veiculoId),
           temperatura_motor: parseFloat(document.getElementById('tel-temp').value),
