@@ -433,9 +433,5 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
 </p>
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=wave&color=0:101D49,50:174A91,100:087E91&height=110&section=footer"
-    width="100%"
-    alt="Faixa azul decorativa"
-  />
+  <img src="assets/faixa-azul.svg" width="100%" alt="Faixa azul Veloce">
 </p>
