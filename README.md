@@ -416,27 +416,19 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
 
 ---
 
-## 👨‍💻 Autoria
-
-- **Autor:** Hallison Assunção
-- **Projeto:** Veloce Logística Inteligente
-- **Área:** Desenvolvimento de Software Full Stack
-- **Segmento:** Gestão de Frotas e Manutenção Preditiva
-- **Localidade:** Brasília — Distrito Federal
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hallisonassuncao)
-
----
+:::writing{variant="standard" id="63822"}
+## 👨‍💻 Desenvolvedor
 
 <p align="center">
-  <strong>VELOCE LOGÍSTICA INTELIGENTE</strong>
+  <strong>Hallison Assunção</strong>
 </p>
 
 <p align="center">
-  Painel Operacional • API REST • Motor Preditivo de Manutenção
+  Desenvolvedor Full Stack | Python | Django | JavaScript
 </p>
 
 <p align="center">
-  🚚 Telemetria • Inteligência Operacional • Disponibilidade de Frota
+  <a href="https://github.com/hallisonassuncao">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
+  </a>
 </p>
-
