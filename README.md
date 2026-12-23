@@ -423,15 +423,10 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
 </p>
 
 <p align="center">
-  Desenvolvedor Full Stack | Python | Django | JavaScript
+  <strong>Hallison Assunção</strong><br>
+  Desenvolvedor Full Stack
 </p>
 
 <p align="center">
-  <a href="https://github.com/hallisonassuncao">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
-<p align="center">
-  <img src="assets/faixa-azul.svg" width="100%" alt="Faixa azul Veloce">
+  <img src="https://placehold.co/1200x65/174A91/174A91.png" width="100%" alt="Faixa azul">
 </p>
