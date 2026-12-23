@@ -431,3 +431,7 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
     <img src="https://img.shields.io/badge/GITHUB-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101D49,50:174A91,100:087E91&height=12&section=footer" width="100%" alt="Faixa azul">
+</p>
