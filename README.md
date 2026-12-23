@@ -418,15 +418,13 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
 
 ## 👨‍💻 Desenvolvedor
 
-<p align="center">
-  <strong style="font-size: 24px;">Hallison Assunção</strong>
-</p>
+<h3 align="center">Hallison Assunção</h3>
+<p align="center">Desenvolvedor Full Stack | Python | Django | JavaScript</p>
+<p align="center"><a href="https://github.com/hallisonassuncao"><img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a></p>
 
-<p align="center">
-  <strong>Hallison Assunção</strong><br>
-  Desenvolvedor Full Stack
-</p>
+---
 
-<p align="center">
-  <img src="https://placehold.co/1200x65/174A91/174A91.png" width="100%" alt="Faixa azul">
-</p>
+<h3 align="center">🚚 VELOCE LOGÍSTICA INTELIGENTE</h3>
+<p align="center"><strong>Sua gestão de frotas sob controle.</strong></p>
+<p align="center"><small>Copyright © 2026 Hallison Assunção</small></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:087F98,45:1646A8,100:101A3B&height=115&section=footer" width="100%" alt="Rodapé azul ondulado VELOCE"></p>
