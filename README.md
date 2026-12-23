@@ -416,11 +416,10 @@ Os testes cobrem o fluxo crítico de análise preditiva (criação da predição
 
 ---
 
-:::writing{variant="standard" id="63822"}
 ## 👨‍💻 Desenvolvedor
 
 <p align="center">
-  <strong>Hallison Assunção</strong>
+  <strong style="font-size: 24px;">Hallison Assunção</strong>
 </p>
 
 <p align="center">
